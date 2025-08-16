@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Day 6 – Mock Test (10 Marks)</title>
+<style>
+  body{font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:20px; line-height:1.5;}
+  .container{max-width:800px;margin:0 auto;padding:20px;border:1px solid #eee;border-radius:8px;}
+  h1{margin-top:0;}
+  .q{margin:14px 0;padding:12px;background:#fafafa;border-radius:6px;}
+  .options label{display:block;margin:6px 0;cursor:pointer;}
+  button{padding:10px 14px;border-radius:6px;border:0;cursor:pointer;font-weight:600;}
+  #submitBtn{background:#2b6cb0;color:#fff;}
+  #resetBtn{background:#e2e8f0;margin-left:8px;}
+  #result{font-size:18px;margin-top:12px;padding:10px;border-radius:6px;}
+  #scoreBox{font-weight:700;font-size:20px;}
+  .correct{color:green;}
+  .wrong{color:#c53030;}
+  .small{font-size:13px;color:#555;margin-top:6px;}
+  .footer{font-size:13px;color:#666;margin-top:12px;}
+  .answers{margin-top:10px;padding:10px;background:#f7fafc;border-radius:6px;}
+  .hidden{display:none;}
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Day 6 – Mock Test (10 Marks)</h1>
+  <p>This is a self-contained HTML quiz file. You can host this on GitHub Pages, Netlify, or any static host and embed it into Google Sites via an <code>&lt;iframe&gt;</code>.</p>
+
+  <form id="quizForm">
+    <div class="q" id="q1">
+      <strong>1. Shivaji Maharaj’s coronation took place at?</strong>
+      <div class="options">
+        <label><input type="radio" name="q1" value="Raigad"> Raigad</label>
+        <label><input type="radio" name="q1" value="Sinhagad"> Sinhagad</label>
+        <label><input type="radio" name="q1" value="Pratapgad"> Pratapgad</label>
+        <label><input type="radio" name="q1" value="Purandar"> Purandar</label>
+      </div>
+    </div>
+
+    <div class="q" id="q2">
+      <strong>2. Which tax was 10% of the revenue?</strong>
+      <div class="options">
+        <label><input type="radio" name="q2" value="Chauth"> Chauth</label>
+        <label><input type="radio" name="q2" value="Sardeshmukhi"> Sardeshmukhi</label>
+        <label><input type="radio" name="q2" value="Lagaan"> Lagaan</label>
+        <label><input type="radio" name="q2" value="Jama"> Jama</label>
+      </div>
+    </div>
+
+    <div class="q" id="q3">
+      <strong>3. Who among the following was NOT part of Ashta Pradhan Mandal?</strong>
+      <div class="options">
+        <label><input type="radio" name="q3" value="Nyayadhish"> Nyayadhish</label>
+        <label><input type="radio" name="q3" value="Panditrao"> Panditrao</label>
+        <label><input type="radio" name="q3" value="Kotwal"> Kotwal</label>
+        <label><input type="radio" name="q3" value="Amatya"> Amatya</label>
+      </div>
+    </div>
+
+    <div class="q" id="q4">
+      <strong>4. “Ganimi Kava” means?</strong>
+      <div class="options">
+        <label><input type="radio" name="q4" value="Fort building"> Fort building</label>
+        <label><input type="radio" name="q4" value="Surprise attack"> Surprise attack</label>
+        <label><input type="radio" name="q4" value="Naval trade"> Naval trade</label>
+        <label><input type="radio" name="q4" value="Tax collection"> Tax collection</label>
+      </div>
+    </div>
+
+    <div class="q" id="q5">
+      <strong>5. Koyna Dam is built on which river?</strong>
+      <div class="options">
+        <label><input type="radio" name="q5" value="Krishna"> Krishna</label>
+        <label><input type="radio" name="q5" value="Bhima"> Bhima</label>
+        <label><input type="radio" name="q5" value="Koyna"> Koyna</label>
+        <label><input type="radio" name="q5" value="Godavari"> Godavari</label>
+      </div>
+    </div>
+
+    <div class="q" id="q6">
+      <strong>6. DPSP are mentioned in which part of the Constitution?</strong>
+      <div class="options">
+        <label><input type="radio" name="q6" value="Part III"> Part III</label>
+        <label><input type="radio" name="q6" value="Part IV"> Part IV</label>
+        <label><input type="radio" name="q6" value="Part V"> Part V</label>
+        <label><input type="radio" name="q6" value="Part VI"> Part VI</label>
+      </div>
+    </div>
+
+    <div class="q" id="q7">
+      <strong>7. The longest river in Maharashtra is?</strong>
+      <div class="options">
+        <label><input type="radio" name="q7" value="Krishna"> Krishna</label>
+        <label><input type="radio" name="q7" value="Bhima"> Bhima</label>
+        <label><input type="radio" name="q7" value="Godavari"> Godavari</label>
+        <label><input type="radio" name="q7" value="Wardha"> Wardha</label>
+      </div>
+    </div>
+
+    <div class="q" id="q8">
+      <strong>8. The head of Shivaji’s council of ministers was?</strong>
+      <div class="options">
+        <label><input type="radio" name="q8" value="Peshwa"> Peshwa</label>
+        <label><input type="radio" name="q8" value="Amatya"> Amatya</label>
+        <label><input type="radio" name="q8" value="Senapati"> Senapati</label>
+        <label><input type="radio" name="q8" value="Mantri"> Mantri</label>
+      </div>
+    </div>
+
+    <div class="q" id="q9">
+      <strong>9. The “heart and soul” of the Constitution is?</strong>
+      <div class="options">
+        <label><input type="radio" name="q9" value="Article 19"> Article 19</label>
+        <label><input type="radio" name="q9" value="Article 32"> Article 32</label>
+        <label><input type="radio" name="q9" value="Article 370"> Article 370</label>
+        <label><input type="radio" name="q9" value="Article 21"> Article 21</label>
+      </div>
+    </div>
+
+    <div class="q" id="q10">
+      <strong>10. Shivaji Maharaj created a strong Navy mainly to protect?</strong>
+      <div class="options">
+        <label><input type="radio" name="q10" value="Inland trade"> Inland trade</label>
+        <label><input type="radio" name="q10" value="Konkan coast"> Konkan coast</label>
+        <label><input type="radio" name="q10" value="Delhi"> Delhi</label>
+        <label><input type="radio" name="q10" value="Marathwada"> Marathwada</label>
+      </div>
+    </div>
+
+    <div style="margin-top:14px;">
+      <button type="button" id="submitBtn">Submit & Grade</button>
+      <button type="button" id="resetBtn">Reset</button>
+    </div>
+  </form>
+
+  <div id="result" class="hidden" role="status" aria-live="polite"></div>
+
+  <div class="answers hidden" id="answersBlock">
+    <h3>Correct Answers</h3>
+    <ol>
+      <li>Raigad</li>
+      <li>Sardeshmukhi</li>
+      <li>Kotwal</li>
+      <li>Surprise attack</li>
+      <li>Koyna</li>
+      <li>Part IV</li>
+      <li>Godavari</li>
+      <li>Peshwa</li>
+      <li>Article 32</li>
+      <li>Konkan coast</li>
+    </ol>
+  </div>
+
+  <div class="footer">
+    <div class="small">Tip: Host this file on a static hosting provider (GitHub Pages, Netlify) and embed it into Google Sites using an &lt;iframe&gt; (Insert → Embed → By URL). If you want, I can also give quick hosting steps.</div>
+  </div>
+</div>
+
+<script>
+(function(){
+  const answers = {
+    q1: "Raigad",
+    q2: "Sardeshmukhi",
+    q3: "Kotwal",
+    q4: "Surprise attack",
+    q5: "Koyna",
+    q6: "Part IV",
+    q7: "Godavari",
+    q8: "Peshwa",
+    q9: "Article 32",
+    q10: "Konkan coast"
+  };
+
+  function getSelected(form, name){
+    const el = form.querySelector('input[name="'+name+'"]:checked');
+    return el ? el.value : null;
+  }
+
+  const form = document.getElementById('quizForm');
+  const submitBtn = document.getElementById('submitBtn');
+  const resetBtn = document.getElementById('resetBtn');
+  const result = document.getElementById('result');
+  const answersBlock = document.getElementById('answersBlock');
+
+  submitBtn.addEventListener('click', function(){
+    let score = 0;
+    let total = Object.keys(answers).length;
+    let unanswered = 0;
+    const feedback = [];
+
+    for(let i=1;i<=total;i++){
+      const key = 'q'+i;
+      const selected = getSelected(form, key);
+      if(selected === null){ unanswered += 1; }
+      if(selected === answers[key]){ score += 1; feedback.push({q:i, ok:true}); }
+      else { feedback.push({q:i, ok:false, selected: selected}); }
+    }
+
+    result.classList.remove('hidden');
+    answersBlock.classList.remove('hidden');
+
+    // Build result HTML
+    let html = '<div id="scoreBox">Score: ' + score + ' / ' + total + '</div>';
+    if(unanswered>0){
+      html += '<div class="small">You left ' + unanswered + ' question(s) unanswered. Try to answer all for full marks.</div>';
+    }
+    html += '<div style="margin-top:10px;">';
+    html += '<ul>';
+    feedback.forEach(function(f){
+      if(f.ok){
+        html += '<li class="correct">Q'+f.q+': Correct</li>';
+      } else {
+        html += '<li class="wrong">Q'+f.q+': Wrong' + (f.selected? (' (You chose: '+f.selected+')') : ' (No answer)') + '</li>';
+      }
+    });
+    html += '</ul></div>';
+
+    // Show a short advice
+    if(score === total){
+      html += '<div class="small">Excellent! Full marks ✅</div>';
+    } else if(score >= Math.ceil(total*0.7)){
+      html += '<div class="small">Good job — revise the wrong answers and try again.</div>';
+    } else {
+      html += '<div class="small">Keep practising. Revisit the Day 6 notes and retry.</div>';
+    }
+
+    result.innerHTML = html;
+    // scroll to result for convenience
+    result.scrollIntoView({behavior:"smooth", block:"center"});
+  });
+
+  resetBtn.addEventListener('click', function(){
+    form.reset();
+    result.classList.add('hidden');
+    answersBlock.classList.add('hidden');
+  });
+})();
+</script>
+
+</body>
+</html>
